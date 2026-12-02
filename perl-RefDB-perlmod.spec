@@ -2,12 +2,12 @@
 
 Name:		perl-%{module}
 Version:	1.2
-Release:	8
+Release:	9
 Summary:	%{module} module for perl
 License:	GPLv2+
 Group:		Development/Perl
 Source:		http://prdownloads.sourceforge.net/refdb/%{module}-%{version}.tar.gz
-URL:		https://refdb.sourceforge.net
+URL:		https://refdb.sourceforge.net/
 
 BuildRequires:	make
 BuildRequires:	perl-devel
